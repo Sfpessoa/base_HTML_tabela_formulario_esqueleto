@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabela  & Formulario desafio Prof. Gpt 03dez</title>
+</head>
+<body>
+  <header>
+    <!-- cabeçalho -->
+     <!-- nav menu -->
+  </header>
+
+  <main>
+    <!-- main  - conteudo princiapl -->
+
+     <section id="tabela"> 
+      <!-- criei uma section para separar a tabela do formulario -->
+       <!-- ESTRUTURA BASICA DE TABELA -->
+       <table border="1">
+        <!-- border 1  -->
+          <thead>
+              <!-- cabeçalho da tabela -->
+               <caption>
+                  <!-- titulo da tabela -->
+               </caption>
+       
+               <tr>
+                  <!-- tr cria linhas -->
+                   <th>
+                      <!-- nome dos campos -->
+                   </th>
+               </tr>
+          </thead>
+          <tbody>
+              <!-- corpo dos dados da tabela -->
+               <tr>
+                  <td>
+                      <!-- dados -->
+                  </td>
+               </tr>
+          <tfoot>
+              <!-- rodape da tabela , total ... -->
+               <tr>
+                  <th>
+                  </th>
+              </tr>
+              <tr>
+                  <td>
+                  </td>
+              </tr>
+          </tfoot>
+       
+       </table>
+     </section>
+
+     <section id="formulario">
+      <!-- section para formulario -->
+       <form action="arquivo_banco_de_dados.php " method="post">
+        <!-- form - abre a estrutura de formulario -->
+         
+            <fieldset>
+              <!-- cria uma secao  -->
+              <legend>DADOS PESSOAIS EX. - TITULO DO FORMULARIO  </legend>
+              <!-- titulo do formulario -->
+                 <label for="nome" >Nome:</label>
+                <!-- nome do campo -->
+                <input type="text" name="nome" id="nome" placeholder="Nome Completo" required>
+                <!-- cria espaço para usuario digitar -->
+                 <!-- type - tipo de campo, name - nome que aparecerá no bancode dados , id - é o idenficador -->
+                <!-- for , name e id - iguais  -->
+                <!-- placeholder - nome interno dentro do box -->
+                <!-- required tona preenchimento obrigatorio -->
+
+                <label for="email">Email:</label>
+                <input type="email" name="email" id="email" placeholder="exemplo@nome.com"> 
+
+                <button type="submit">Enviar</button>
+                <button type="reset">Limpar</button>
+            </fieldset> 
+
+            <fieldset>
+                <legend>Curso </legend>
+                <label for="curso">Curso:</label>
+                <select name="curso" id="curso">
+                  <!-- cselect cria uma seleção com opçoes -->
+                   <option value="">Selecione</option>
+                   <option value="full_stack">Full Stack</option>
+                   <option value="data_analytics">Data Analytics</option>
+                </select>                
+             </fieldset>
+
+              <label for="observacao">Observação</label>
+              <textarea name="observacao" id="observacao">Digite aqui!</textarea>
+              <!-- cria uma area para obsevacao -->
+
+              <fieldset>
+                <!-- EXEMPLO USANDO PARA ESCOLHER UMA OPÇAO-->
+                <table>
+                <thead>
+                  <tr>
+                    <th>Utilizador</th>
+                    <th>Aprovar</th>
+                    <th>Rejeitar</th>
+                  </tr>
+                </thead>
+                <tbody>
+                <tr>
+                  <td>Ana Silva</td>
+                  <td>
+                    <input type="radio" id="ana-aprovar" name="decisao_ana" value="aprovar">
+                    <label for="ana-aprovar">Aprovar</label>
+                  </td>
+                  <td>
+                    <input type="radio" id="ana-rejeitar" name="decisao_ana" value="rejeitar">
+                    <label for="ana-rejeitar">Rejeitar</label>
+                  </td>
+                </tr>
+                <tr>
+                  <td>Bruno Costa</td>
+                  <td>
+                    <input type="radio" id="bruno-aprovar" name="decisao_bruno" value="aprovar">
+                    <label for="bruno-aprovar">Aprovar</label>
+                  </td>
+                  <td>
+                    <input type="radio" id="bruno-rejeitar" name="decisao_bruno" value="rejeitar">
+                    <label for="bruno-rejeitar">Rejeitar</label>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+            <button type="submit">Guardar</button>
+            
+            </fieldset>
+
+                          <!--EXEMPLO DE CHECKBOX  -->
+            <fieldset>
+              <legend>Escolha os itens de papelaria:</legend>
+
+              <div>
+                <input type="checkbox" id="caneta" name="papelaria" value="caneta">
+                <label for="caneta">Caneta esferográfica</label>
+              </div>
+
+              <div>
+                <input type="checkbox" id="caderno" name="papelaria" value="caderno">
+                <label for="caderno">Caderno universitário</label>
+              </div>
+
+              <div>
+                <input type="checkbox" id="borracha" name="papelaria" value="borracha">
+                <label for="borracha">Borracha branca</label>
+              </div>
+            </fieldset>
+
+            <button type="submit">Enviar pedido</button>        
+
+       </form>
+
+     </section>
+
+  </main>
+
+  <footer>
+    <!-- rodape -->
+  </footer>
+    
+</body>
+</html>
